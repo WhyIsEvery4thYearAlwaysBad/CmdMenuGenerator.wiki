@@ -21,11 +21,14 @@ Syntax: `BIND <title : string> <command string : string> |`
 
 Example:
 `BIND "#ÜbersawIsOverrated" "say #ÜbersawIsOverrated" |`  
+
 Display in voicemenu:  
-![#ÜbersawIsOverrated hashtag in captions.](/assets/example/bindexampledisplay.png)  
-`*1 key is pressed*`
+
+![#ÜbersawIsOverrated hashtag in captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampledisplay.png)  
+`*1 key is pressed*`  
 Output:  
-![#ÜbersawIsOverrated hashtag in chat.](/assets/example/bindexampleoutput.png)
+
+![#ÜbersawIsOverrated hashtag in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampleoutput.png)
 
 The number key bound is determined by the bind's placement in a page.
 For example in the page:  
@@ -44,7 +47,7 @@ The bind titled "Flank!" will be bound to 3.
 #### Toggle Bind
 Syntax: `TOGGLE BIND <title : string> <command string : string> <title : string> <command string : string> ... |`
 
-A toggle bind is a bind with multiple states. Each time it is ran, it changes to the next state until it modulates back to its first state. Order matters here.
+A toggle bind is a bind with multiple states. Each time it is ran, it changes to the next state until it modulates back to its first state. The first state is always the first bind (first 2 strings).
 
 Example:
 ```
@@ -53,13 +56,13 @@ TOGGLE BIND "Debug Full" "debug=on" "Debug Minimal" "debug=minimal" "Debug Off" 
 Result in-game:  
 	1. Debug Full  
 `*hits 1*`  
-`executes "debug=on"`  
+`*executes "debug=on"*`  
 	1. Debug Minimal  
 `*hits 1*`  
-`executes "debug=minimal"`  
+`*executes "debug=minimal"*`  
 	1. Debug Off  
 `*hits 1*`  
-`executes "debug=off"`  
+`*executes "debug=off"*`  
 `cycles back to Debug Full`  
 ### Page
 Syntax: `<title : string> { ... }`  

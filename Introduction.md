@@ -4,20 +4,20 @@ In source, a voicecommand is a predefined call that displays in chat and sends a
 A voicemenu is a selection of voicecommandss that appears generally to your left. 
 Like this:
 
-![Zoomed-in older Team Fortress 2 voicemenu](/assets/wiki/voicemenureference.png)  
-An emulated voicemenu is a voicemenu that is simulated using captions and scripting.
-Like this:
+![Zoomed-in older Team Fortress 2 voicemenu](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/wiki/voicemenureference.png)  
+An emulated voicemenu is a voicemenu that is simulated using captions and scripting.  
+Like this:  
+![List of text from captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample.png)  
 
-![List of text from captions.](/assets/example/pageexample.png)
-
-## Source voicemenus vs. Emulated voicemenus.
-± - Negligable benefit/downside.
-✓ Benefit.
-❌ Downside.
+## Source voicemenus vs. Emulated voicemenus.  
+± - Negligable benefit.  
+∓ - Negligable downside.  
+✓ Benefit.  
+❌ Downside.  
 Criteria | Source Voicemeus | Emulated voicemenus
 ---------|------------------|--------------------
-Quick to setup | ✓ | ❌ Requires scripting.
-Localizable Strings | ± Users need your | ± Can be mimiced by cycling emuvoicemenus
+Quick to setup | ✓ | ∓ Depends on complexity of voicemenu.
+Localizable Strings | ± Users need your custom resource file to see your localizable strings. | ∓ Can be mimiced by cycling other voicemenus.
 Assignable gestures | ± | ±
 Command whitelist | ❌ Only voicecommands. | ✓ Any command.
 Maximum VMs usable | ❌ 9 | ✓ Infinite

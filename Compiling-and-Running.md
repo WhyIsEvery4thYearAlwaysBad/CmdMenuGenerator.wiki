@@ -2,3 +2,5 @@ Note: this program only generates the neccessary files needed to run. You will h
 Running: `cvm_generate.exe <source file> [/? | -o=]`
 * `/?` - Displays the help menu. You can altern
 * `-o=` - Output directory; folder with captions will have "captions" appended.
+# Running
+If you need to change `cc_lang` at any time, the caption language that this program uses is `customvoicemenu`.

@@ -12,20 +12,21 @@ Like this:
 ## Source voicemenu vs. Emulated voicemenu.  
 ± - Negligible benefit.  
 ∓ - Negligible downside.  
+? - Dependent on context.  
 ✓ Benefit.  
 ❌ Downside.  
 Criteria | Source Voicemeus | Emulated voicemenus
 ---------|------------------|--------------------
-Quick to setup | ✓ | ∓ Depends on complexity of voicemenu.
+Quick to setup | ✓ | ? Dependent on complexity.
 Localized Strings | ± Users need your custom resource file to see your localized strings. | ∓ Can be mimicked by cycling other voicemenus.
-Assignable gestures | ± | ±
+Assignable gestures | ± Yes | ∓ No
 Command whitelist | ❌ Only voicecommands. | ✓ Any command.
 Maximum VMs usable | ❌ 9 | ✓ Infinite
 Maximum Voicecommands per menu | ❌ 9 | ✓ Infinite
 Formattable? | ❌ No | ✓ Yes
 Cooldown? | ❌ Cooldown increases over spam. | ∓ Only affected by chat cooldown.
 Valid with `sv_pure`? | ❌ No | ✓ Yes
-
+Adaptability | ✓ Adaptable | ? Dependent on complexity.
 ## Why does this generator exist?
 The voicemenu in Source games do work. However, not everyone is satisfied with them, so the general response is to modify it. Voicemenus are defined in a file called `voicecommands.txt`, and you can modify it. 
 

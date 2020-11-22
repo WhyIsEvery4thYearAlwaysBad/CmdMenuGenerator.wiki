@@ -67,7 +67,7 @@ Result in-game:
 ### Page
 Syntax: `<title : string> { ... }`  
 
-A page is a collection of binds and toggle binds. You can insert pages into parent pages, or run `"exec $pageopen_<title>"`  
+A page is a collection of binds and toggle binds. You can insert pages into parent pages to execute in tree-like fashion, or run `"exec $pageopen_<title>"` to execute them directly.
 NOTE: In the files, a page uses a formatted title in which:  
 * Has caption tags, punctuation, and non-ascii characters removed.  
 * Is all lower case.  
@@ -82,12 +82,36 @@ Example:
 	BIND "ENEMY SPY" "say_team *ENEMY SPY ROUND HERE*" |
 }
 ```  
+Result in game: 
 `*executes $pageopen_comp_callouts*`  
-Result in game:  
+ 
 	1. ENEMY PUSHING  
 	2. ENEMY SPY  
 
-To exit the menu, select an option, or run `cvm.exitmenu`.
+Example:  
+```
+"Chat Binds" {
+	"Cringe Binds" {
+              BIND "RandomCritJoke" "say RandomCrits are fair and balanced." |
+	}
+	"Callouts" {
+		BIND "Sniper!" "say_team SNIPER AHEAD!" |
+		BIND "Medic Has Über!" "say_team ENEMY ÜBER PREPPED!" |
+	}
+}
+```
+Result in game:  
+`*executes $pageopen_chat_binds*`  
+ 
+	1. Cringe Binds  
+	2. Callouts  
+`*hits 2*`  
+
+	1. Sniper!  
+	2. Medic Has Über!  
+`*hits 2*`  
+Output in Chat: `(TEAM) <playername>: ENEMY ÜBER PREPPED.`  
+To exit the menu, select an option, or run `cvm.exitmenu`.  
 ### Key Value
 Key-Values are the program's main way of configuration. They can only be assigned.
 

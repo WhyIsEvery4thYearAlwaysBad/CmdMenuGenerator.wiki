@@ -73,7 +73,7 @@ NOTE: In the files, a page uses a formatted title in which:
 * Is all lower case.  
 * All spaces ( ) are replaced with underscores (_).  
 
-For instance, the page titled "Callouts" will use `"callouts"` internally in the voicemenu vpk. If you were to open this page, you'd need to call `exec $pageopen_callouts`.  
+For instance, the page titled "Callouts" will use `"callouts"` internally in the output voicemenu cfg folder. If you were to open this page, you'd need to call `exec $pageopen_callouts`.  
 
 Example:  
 ```  

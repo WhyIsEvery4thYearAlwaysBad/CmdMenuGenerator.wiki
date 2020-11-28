@@ -115,7 +115,7 @@ To exit the menu, select an option, or run `cvm.exitmenu`.
 ### Key Value
 Key-Values are the program's main way of configuration. They can only be assigned.
 
-Syntax: `<key : identifier> = <value : string>`
+Syntax: `<key : identifier> = <value : string>`  
 Example: `#cvm.resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"`
 
 Key Values used by the generator:

@@ -43,7 +43,7 @@ The bind titled "Sniper!" will be bound to 1, since it appears first.
 The bind titled "Sticky Trap!" will be bound to 2.  
 The bind titled "Flank!" will be bound to 3.  
 
-Currently only accessible in the development branch, you can use prefix the bind with `NOFORMAT` to prevent formatting of any kind. You can also use `NOEXIT` to prevent the bind exiting. Also applies to toggle binds.
+Currently only accessible in the development branch, you can use prefix the bind with `NOFORMAT` to display with only the bind title, instead of the format KV. You can also use `NOEXIT` to prevent the bind exiting. Also applies to toggle binds.
 
 #### Toggle Bind
 Syntax: `TOGGLE BIND <title : string> <command string : string> <title : string> <command string : string> ... |`

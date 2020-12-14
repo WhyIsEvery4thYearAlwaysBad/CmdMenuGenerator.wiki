@@ -43,6 +43,7 @@ The bind titled "Sniper!" will be bound to 1, since it appears first.
 The bind titled "Sticky Trap!" will be bound to 2.  
 The bind titled "Flank!" will be bound to 3.  
 
+Currently only accessible in the development branch, you can use prefix the bind with `NOFORMAT` to prevent formatting of any kind. You can also use `NOEXIT` to prevent the bind exiting. Also applies to toggle binds.
 
 #### Toggle Bind
 Syntax: `TOGGLE BIND <title : string> <command string : string> <title : string> <command string : string> ... |`
@@ -67,13 +68,13 @@ Result in-game:
 ### Page
 Syntax: `<title : string> { ... }`  
 
-A page is a collection of binds and toggle binds. You can insert pages into parent pages to execute in tree-like fashion, or run `"exec $pageopen_<title>"` to execute them directly.
+A page is a collection of binds and toggle binds. You can insert pages into parent pages, or run `"exec $pageopen_<title>"`  
 NOTE: In the files, a page uses a formatted title in which:  
 * Has caption tags, punctuation, and non-ascii characters removed.  
 * Is all lower case.  
 * All spaces ( ) are replaced with underscores (_).  
 
-For instance, the page titled "Callouts" will use `"callouts"` internally in the output voicemenu cfg folder. If you were to open this page, you'd need to call `exec $pageopen_callouts`.  
+For instance, the page titled "Callouts" will use `"callouts"` internally in the voicemenu vpk. If you were to open this page, you'd need to call `exec $pageopen_callouts`.  
 
 Example:  
 ```  
@@ -82,40 +83,16 @@ Example:
 	BIND "ENEMY SPY" "say_team *ENEMY SPY ROUND HERE*" |
 }
 ```  
-Result in game: 
 `*executes $pageopen_comp_callouts*`  
- 
+Result in game:  
 	1. ENEMY PUSHING  
 	2. ENEMY SPY  
 
-Example:  
-```
-"Chat Binds" {
-	"Cringe Binds" {
-              BIND "RandomCritJoke" "say RandomCrits are fair and balanced." |
-	}
-	"Callouts" {
-		BIND "Sniper!" "say_team SNIPER AHEAD!" |
-		BIND "Medic Has Über!" "say_team ENEMY ÜBER PREPPED!" |
-	}
-}
-```
-Result in game:  
-`*executes $pageopen_chat_binds*`  
- 
-	1. Cringe Binds  
-	2. Callouts  
-`*hits 2*`  
-
-	1. Sniper!  
-	2. Medic Has Über!  
-`*hits 2*`  
-Output in Chat: `(TEAM) <playername>: ENEMY ÜBER PREPPED.`  
-To exit the menu, select an option, or run `cvm.exitmenu`.  
+To exit the menu, select an option, or run `cvm.exitmenu`.
 ### Key Value
 Key-Values are the program's main way of configuration. They can only be assigned.
 
-Syntax: `<key : identifier> = <value : string>`  
+Syntax: `<key : identifier> = <value : string>`
 Example: `#cvm.resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"`
 
 Key Values used by the generator:
@@ -125,3 +102,4 @@ Key Values used by the generator:
 * `#cvm.resetkeys` - Command-String that runs after selecting a bind. Default value is "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10".
 * `#cvm.predisplay_time` - cc_predisplay_time is set after exiting menu. Key Value determines the cvar value. Default value is "0.25".
 * `#cvm.linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
+* `format` - (**IN DEVELOPMENT BRANCH ONLY**) Sets formatting for titles of binds and pages. All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" will be replaced with the bind/page's actual title. This replaces `#cvm.boldbydefault`, `#cvm.italicizedbydefault`, and `#cvm.defaultcolor` KVs.

@@ -106,7 +106,7 @@ Result in game:
 
 To exit the menu, select an option, or run `cvm.exitmenu`.
 ### Key Value
-Key-Values are the program's main way of configuration. They can only be assigned.
+Key-Values (KVs) are the program's main way of configuration. They can only be assigned.
 
 Syntax: `<key : identifier> = <value : string>`
 Example: `resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"`
@@ -116,7 +116,9 @@ Key Values used by the generator:
 * `predisplay_time` - cc_predisplay_time is set after exiting menu. Key Value determines the cvar value. Default value is "0.25".
 * `linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
 * `format` - (**IN DEVELOPMENT BRANCH ONLY**) Sets formatting for titles of binds and pages. All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" strings will be replaced with the bind/page's actual title. 
+
 Legacy KVs:
+
 * `#cvm.boldbydefault` - If set to true, will bold all pages with \<B\>. As a result, \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.italicizedbydefault` - If set to true, will italicize all entries with \<I\>. As a result, \<I\> in titles will unitalicize the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.defaultcolor` - Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any <clr> tags. Default value is "".

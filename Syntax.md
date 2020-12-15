@@ -43,7 +43,23 @@ The bind titled "Sniper!" will be bound to 1, since it appears first.
 The bind titled "Sticky Trap!" will be bound to 2.  
 The bind titled "Flank!" will be bound to 3.  
 
-Currently only accessible in the development branch, you can use prefix the bind with `NOFORMAT` to display with only the bind title, instead of the format KV. You can also use `NOEXIT` to prevent the bind exiting. Also applies to toggle binds.
+You can use prefix a bind, toggle bind, or page with `NOFORMAT` to display with only the bind title, instead of using the format KV. You can also use `NOEXIT` to prevent the bind exiting. 
+
+e.g
+```
+NOFORMAT "<I>Credits<I>" {
+        NOFORMAT TOGGLE BIND "<—————————— Do you know the way to town sir?" "" "Do you know the way to town sir? ——————————>" "" |
+        NOFORMAT BIND "——————————> Created By ME! <——————————" "" |
+        NOFORMAT TOGGLE BIND "<—————————— Yeah it's back the way you came." "" "Yeah it's back the way you came. ——————————>" "" |
+}
+```
+
+Result:
+```
+<—————————— Do you know the way to town sir?
+——————————> Created By ME! <——————————
+<—————————— Yeah it's back the way you came.
+```
 
 #### Toggle Bind
 Syntax: `TOGGLE BIND <title : string> <command string : string> <title : string> <command string : string> ... |`
@@ -93,13 +109,14 @@ To exit the menu, select an option, or run `cvm.exitmenu`.
 Key-Values are the program's main way of configuration. They can only be assigned.
 
 Syntax: `<key : identifier> = <value : string>`
-Example: `#cvm.resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"`
+Example: `resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"`
 
 Key Values used by the generator:
+* `resetkeys` - Command-String that runs after selecting a bind. Default value is "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10".
+* `predisplay_time` - cc_predisplay_time is set after exiting menu. Key Value determines the cvar value. Default value is "0.25".
+* `linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
+* `format` - (**IN DEVELOPMENT BRANCH ONLY**) Sets formatting for titles of binds and pages. All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" strings will be replaced with the bind/page's actual title. 
+Legacy KVs:
 * `#cvm.boldbydefault` - If set to true, will bold all pages with \<B\>. As a result, \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.italicizedbydefault` - If set to true, will italicize all entries with \<I\>. As a result, \<I\> in titles will unitalicize the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.defaultcolor` - Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any <clr> tags. Default value is "".
-* `#cvm.resetkeys` - Command-String that runs after selecting a bind. Default value is "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10".
-* `#cvm.predisplay_time` - cc_predisplay_time is set after exiting menu. Key Value determines the cvar value. Default value is "0.25".
-* `#cvm.linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
-* `format` - (**IN DEVELOPMENT BRANCH ONLY**) Sets formatting for titles of binds and pages. All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" will be replaced with the bind/page's actual title. This replaces `#cvm.boldbydefault`, `#cvm.italicizedbydefault`, and `#cvm.defaultcolor` KVs.

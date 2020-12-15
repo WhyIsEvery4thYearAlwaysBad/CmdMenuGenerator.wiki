@@ -117,6 +117,8 @@ Key Values used by the generator:
 * `linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
 * `format` - Sets formatting for titles of binds and pages. All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" strings will be replaced with the bind/page's actual title. 
 
+Sidenote: If the format KV is surrounded in <B> or <I> tags, you will have to append a space to the end of the string. This is because a <cr> tag will not shift to the next line if no character is before it.
+
 Legacy KVs:
 
 * `#cvm.boldbydefault` - If set to true, will bold all pages with \<B\>. As a result, \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".

@@ -49,7 +49,7 @@ e.g
 ```
 NOFORMAT "<I>Credits<I>" {
         NOFORMAT TOGGLE BIND "<—————————— Do you know the way to town sir?" "" "Do you know the way to town sir? ——————————>" "" |
-        NOFORMAT BIND "——————————> Created By ME! <——————————" "" |
+        NOFORMAT NOEXIT BIND "——————————> Created By ME! <——————————" "" |
         NOFORMAT TOGGLE BIND "<—————————— Yeah it's back the way you came." "" "Yeah it's back the way you came. ——————————>" "" |
 }
 ```

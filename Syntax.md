@@ -71,16 +71,16 @@ Example:
 TOGGLE BIND "Debug Full" "debug=on" "Debug Minimal" "debug=minimal" "Debug Off" "debug=off"  |
 ```
 Result in-game:  
-	1. Debug Full  
+![1. Debug Full](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/togglebindexample.png)
 `*hits 1*`  
 `*executes "debug=on"*`  
-	1. Debug Minimal  
+![1. Debug Minimal](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/togglebindexample1.png)
 `*hits 1*`  
 `*executes "debug=minimal"*`  
-	1. Debug Off  
+![1. Debug Off](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/togglebindexample2.png)
 `*hits 1*`  
 `*executes "debug=off"*`  
-`cycles back to Debug Full`  
+`*cycles back to Debug Full*`  
 ### Page
 Syntax: `<title : string> { ... }`  
 
@@ -101,8 +101,7 @@ Example:
 ```  
 `*executes $pageopen_comp_callouts*`  
 Result in game:  
-	1. ENEMY PUSHING  
-	2. ENEMY SPY  
+![1. ENEMY PUSHING <newline>2. ENEMY SPY](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample2.png)
 
 To exit the menu, select an option, or run `cvm.exitmenu`.
 ### Key Value

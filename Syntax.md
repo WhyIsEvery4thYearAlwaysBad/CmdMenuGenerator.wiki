@@ -28,7 +28,7 @@ Display in voicemenu:
 `*1 key is pressed*`  
 Output:  
 
-!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexample_output.png)
+!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexample_out.png)
 
 The number key bound is determined by the bind's placement in a page.
 For example in the page:  

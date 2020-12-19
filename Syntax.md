@@ -24,11 +24,11 @@ Example:
 
 Display in voicemenu:  
 
-!["1. {Meme Bind}" in source captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampledisplay.png)  
+!["1. {Meme Bind}" in source captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexample.png)  
 `*1 key is pressed*`  
 Output:  
 
-!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampleoutput.png)
+!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexample_output.png)
 
 The number key bound is determined by the bind's placement in a page.
 For example in the page:  

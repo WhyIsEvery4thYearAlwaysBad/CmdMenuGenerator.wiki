@@ -20,7 +20,7 @@ In the VMG Language, a bind is a command string that is displayed as its title, 
 Syntax: `BIND <title : string> <command string : string> |`  
 
 Example:
-`BIND "{Meme Bind}" "say Random Crits are overrated." |`  
+`BIND "{Meme Bind}" "say Random Crits jokes are overrated." |`  
 
 Display in voicemenu:  
 

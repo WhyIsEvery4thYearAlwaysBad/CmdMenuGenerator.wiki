@@ -22,13 +22,6 @@ Syntax: `BIND <title : string> <command string : string> |`
 Example:
 `BIND "{Meme Bind}" "say Random Crits are overrated." |`  
 
-Display in voicemenu:  
-
-!["1. {Meme Bind}" in source captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampledisplay.png)  
-`*1 key is pressed*`  
-Output:  
-
-!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampleoutput.png)
 
 The number key bound is determined by the bind's placement in a page.
 For example in the page:  

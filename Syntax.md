@@ -20,15 +20,15 @@ In the VMG Language, a bind is a command string that is displayed as its title, 
 Syntax: `BIND <title : string> <command string : string> |`  
 
 Example:
-`BIND "#ÜbersawIsOverrated" "say #ÜbersawIsOverrated" |`  
+`BIND "{Meme Bind}" "say Random Crits are overrated." |`  
 
 Display in voicemenu:  
 
-![#ÜbersawIsOverrated hashtag in captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampledisplay.png)  
+!["1. {Meme Bind}" in source captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampledisplay.png)  
 `*1 key is pressed*`  
 Output:  
 
-![#ÜbersawIsOverrated hashtag in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampleoutput.png)
+!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexampleoutput.png)
 
 The number key bound is determined by the bind's placement in a page.
 For example in the page:  

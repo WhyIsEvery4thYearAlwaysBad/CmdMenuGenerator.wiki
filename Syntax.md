@@ -117,7 +117,7 @@ Key Values used by the generator:
 * `format` - Sets formatting for titles of binds and pages. Default value is "$(nkey). $(str)".
 All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" strings will be replaced with the bind/page's actual title. 
 
-**Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string. This is because a <cr> tag will not shift to the next line if no character is before it.**
+**Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string. This is because a \<cr\> tag will not shift to the next line if no character is before it.**
 
 Legacy KVs:
 

@@ -43,7 +43,7 @@ The bind titled "Sniper!" will be bound to 1, since it appears first.
 The bind titled "Sticky Trap!" will be bound to 2.  
 The bind titled "Flank!" will be bound to 3.  
 
-You can use prefix a bind, toggle bind, or page with `NOFORMAT` to display with only the bind title, instead of using the format KV. You can also use `NOEXIT` to prevent the bind exiting. 
+You can use prefix a bind, toggle bind, or page with `NOFORMAT` to display with only the bind title, instead of using the format KV. You can also use `NOEXIT` to prevent the bind from exiting, but it will not work on pages because they do not exit menus by default. If a NOEXIT keyword was used on a page, the compiler will default to an error.   
 
 e.g
 ```

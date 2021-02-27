@@ -1,6 +1,6 @@
-This program is for source games ONLY. Also please note that captions will look different if you have a custom HUD or modified how captions are displayed.
+This program is only for Source games. Also please note that captions will look different if you have a custom HUD or modified how captions are displayed.
 ## What is a voicemenu?
-In Source, a voicecommand is a predefined call that can display text in chat and sends an audible version.  
+In Source a voicecommand is a predefined call that can display text in chat and sends an audible version.  
 A voicemenu is a selection of voicecommands that appears generally to your left. 
 Like this:
 
@@ -12,9 +12,9 @@ Like this:
 ## Why does this generator exist?
 The voicemenu in Source games do work. However, not everyone is satisfied with them, so the general response is to modify it. Voicemenus are defined in a file called `voicecommands.txt`, and you can modify it. 
 
-Unfortunately however, voicecommands.txt is *not* in any `sv_pure` level. As a result, you can only remove voicecommands. There is another way though: We can use captions and scripting to emulate a voicemenu, which has a number of advantages that are defined in the comparison table below.
+Unfortunately voicecommands.txt is *not* in any `sv_pure` level. As a result you can only remove voicecommands. There is another way though: We can use captions and scripting to emulate a voicemenu, which has a number of advantages that are defined in the comparison table below.
 
-One problem however, is that it can take a long time to actually make an emulated voicemenu from scratch. First it needs to be efficient and usable, which requires planning. Then you have to figure out how to make an emulated voicemenu. Next you have to write the cfg files neccessary. Finally you have to rigorously test it. This process can take a long time to complete depending on how complex your emulated voicemenu will be.
+One problem however is that it can take a long time to actually make an emulated voicemenu from scratch. First it needs to be efficient and usable, which requires proper planning. Then you have to figure out how to make an emulated voicemenu. Next you have to write the cfg files neccessary. Finally you have to rigorously test it. This process can take a long time to complete depending on how complex your emulated voicemenu will be.
 
 This is why this generator was made: To reduce wasted time on making emulated voicemenus, so that you only have to focus on the first step mentioned above. I originally made a remote repository for this program to function as a backup, but seeing as how it is public anyways, I decided to touch it up for end-users.
 

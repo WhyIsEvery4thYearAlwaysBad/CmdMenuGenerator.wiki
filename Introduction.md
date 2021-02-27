@@ -10,7 +10,7 @@ Like this:
 ![List of text from captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample.png)  
 
 ## Why does this generator exist?
-The voicemenu in Source games do work. However, not everyone is satisfied with them, so the general response is to modify it. Voicemenus are defined in a file called `voicecommands.txt`, and you can modify it. 
+The voicemenu in Source games do work for their intended purpose. Not everyone is satisfied with them however, so the general response is to modify it. Voicemenus are defined in a file called `voicecommands.txt`, and you can modify it. 
 
 Unfortunately voicecommands.txt is *not* in any `sv_pure` level. As a result you can only remove voicecommands. There is another way though: We can use captions and scripting to emulate a voicemenu, which has a number of advantages that are defined in the comparison table below.
 

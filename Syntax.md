@@ -48,9 +48,9 @@ You can use prefix a bind, toggle bind, or page with `NOFORMAT` to display with 
 e.g
 ```
 NOFORMAT "<I>Credits<I>" {
-        NOFORMAT TOGGLE BIND "<—————————— Do you know the way to town sir?" "" "Do you know the way to town sir? ——————————>" "" |
-        NOFORMAT NOEXIT BIND "——————————> Created By ME! <——————————" "" |
-        NOFORMAT TOGGLE BIND "<—————————— Yeah it's back the way you came." "" "Yeah it's back the way you came. ——————————>" "" |
+        NOFORMAT TOGGLE BIND "<—————————— Do you know the way to town sir?<cr>" "" "Do you know the way to town sir? ——————————><cr>" "" |
+        NOFORMAT NOEXIT BIND "——————————> Created By ME! <——————————<cr>" "" |
+        NOFORMAT TOGGLE BIND "<—————————— Yeah it's back the way you came.<cr>" "" "Yeah it's back the way you came. ——————————><cr>" "" |
 }
 ```
 

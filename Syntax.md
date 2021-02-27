@@ -114,11 +114,11 @@ Key Values used by the generator:
 * `resetkeys` - Command-String that runs after selecting a bind. Default value is "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10".
 * `predisplay_time` - cc_predisplay_time is set after exiting menu. Key Value determines the cvar value. Default value is "0.25".
 * `linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
-* `format` - Sets formatting for titles of binds and pages. Default value is "$(nkey). $(str)".
+* `format` - Sets formatting for titles of binds and pages. Default value is "$(nkey). $(str)<cr>".
 All "$(nkey)" strings will be replaced with the bind/page's resulting number key, and all "$(str)" strings will be replaced with the bind/page's actual title. 
 * `consolemode` - If set to true, then use the console to display binds instead of captions. Default value is "false".
 
-**Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string. This is because a \<cr\> tag will not shift to the next line if no character is before it.**
+**Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string for the \<cr\> tag to work.**
 
 Legacy KVs:
 

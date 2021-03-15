@@ -1,29 +1,31 @@
 # Compiletime
-**Note: this program only generates the neccessary files needed to run. You will have to compile the captions and convert the main directory to a [VPK](https://developer.valvesoftware.com/wiki/VPK) yourself. I highly recommend making a Batch/Bash script if you are going to compile your emulated voicemenu(s) a lot.**
+**Note: this program only generates the neccessary files needed for compilation. You will have to compile the captions and convert the main directory to a [VPK](https://developer.valvesoftware.com/wiki/VPK).**
 
 Command-Line syntax: `cvm_generate.exe <source file> [-o, --outputdir] [-h, --help]`
-* `<source file>` - Path to file used for compilation.
+* `<source file>` - Path to file used for compilation. 
 * `-h`, `--help` - Displays the help menu.
 * `-o`, `--output-dir` - Output directory for configuration and caption files.
 
 # Runtime
 
-This program generates your voicemenu(s) as a [*library*](https://en.wikipedia.org/wiki/Library_\(computing\)) and not as a *stand-alone executable*. That means that you can't just drop your compiled voicemenus in the "custom" folder; you will also have to setup some basic scripts to actually use your voicemenu(s). For instance if you wanted to open/close a page with the formatted name "root" by holding/releasing a key, this is the needed code to do so:
+After compiling your voicemenu you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec activate_cvm" before using your voicemenus' pages, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically.
 
-	alias +<name> "exec $pageopen_root"
+To actually *use* the page you want, you first need to peer into your compiled voicemenu folder (and then the cfg folder), and then use the formatted and unformatted names of your pages to figure the file of the wanted page. After that it's as simple just execing that page and now you're able to use your pages. Now the *way* you actually run your pages is based on preference, but I have templates of ways you can open pages below if you don't want to work out how to open them yourself.
+
+Code template if you want to open/close a page by holding/releasing a key:
+
+	alias +<name> "exec $pageopen_<formatted page name>"
 	alias -<name> "cvm.exitmenu"
 	bind <KEY> +<name>
 
-Code if you want to open/close the page "root" by pressing a key once/twice respectively: 
+Code template if you want to open/close a page by pressing a key once/twice: 
 
 	bind <KEY> +<name>
-	alias +<name 1> "exec $pageopen_<formatted name>"
+	alias +<name 1> "exec $pageopen_<formatted page name>"
 	alias -<name 1> "alias -<name> -<name 2>; alias +<name>	+<name 2>"
 	alias +<name 2> "cvm.exitmenu"
 	alias -<name 2> "alias -<name> -<name 1>; alias +<name> +<name 1>"
 	-<name 2>
-
-**You must `exec activate_cvm.cfg` *first* before running your voicemenu, otherwise your voicemenus will not function properly!**
 
 To open the page you want simply look into the complied voicemenu folder for the target page's formatted name, which is prepended with "\$pageopen_". If your compiled voicemenu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) compiler that generally comes with your target Source game.
 

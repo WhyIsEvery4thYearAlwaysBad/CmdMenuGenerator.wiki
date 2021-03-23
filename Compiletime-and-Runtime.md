@@ -8,32 +8,32 @@ Command-Line syntax: `cvm_generate.exe <source file> [-o, --outputdir] [-h, --he
 
 # Runtime
 
-After compiling your voicemenu you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec activate_cvm" before using your voicemenus' pages, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically.
+After compiling your command menus you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec activate_cvm" before using your voicemenus' command menus, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically.
 
-To actually *use* the page you want, you first need to peer into your compiled voicemenu folder (and then the cfg folder), and then use the formatted and unformatted names of your pages to figure the file of the wanted page. After that it's as simple just execing that page and now you're able to use your pages. Now the *way* you actually run your pages is based on preference, but I have templates of ways you can open pages below if you don't want to work out how to open them yourself.
+To actually *use* the command menu you want, you first need to peer into your compiled command menu folder (and then the cfg folder), and then use the formatted and unformatted names of your command menus to figure the file of the wanted command menu. After that it's as simple just execing that command menu. Now the *method* used to run your command menus is based on preference, but I have templates of some methods below if you don't want to work out how to open them yourself.
 
-Code template if you want to open/close a page by holding/releasing a key:
+Code template if you want to open/close a command menu by holding/releasing a key:
 
-	alias +<name> "exec $pageopen_<formatted page name>"
+	alias +<name> "exec $pageopen_<unformatted command menu name>"
 	alias -<name> "cvm.exitmenu"
 	bind <KEY> +<name>
 
-Code template if you want to open/close a page by pressing a key once/twice: 
+Code template if you want to open/close a command menu by pressing a key once/twice: 
 
 	bind <KEY> +<name>
-	alias +<name 1> "exec $pageopen_<formatted page name>"
+	alias +<name 1> "exec $pageopen_<unformatted command menu name>"
 	alias -<name 1> "alias -<name> -<name 2>; alias +<name>	+<name 2>"
 	alias +<name 2> "cvm.exitmenu"
 	alias -<name 2> "alias -<name> -<name 1>; alias +<name> +<name 1>"
 	-<name 2>
 
-To open the page you want simply look into the complied voicemenu folder for the target page's formatted name, which is prepended with "\$pageopen_". If your compiled voicemenu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) compiler that generally comes with your target Source game.
+To open the command menu you want simply look into the complied command menu folder for the target command menu's unformatted name, which is prepended with "\$cmenuopen_". If your compiled command menu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) compiler that generally comes with your target Source game.
 
-(If you need to change the `cc_lang` cvar at any time, the caption language that this program uses is `customvoicemenu`)
+(If you need to change the `cc_lang` cvar at any time, the caption language that this program uses is `commandmenu`)
 
 ## The Displays
 
-If your voicemenu uses captions, then you may notice that the display is slow and not where you want it to be. This is likely the result of your HUD. To change it locate your HUD's "hudlayout.res" file and find the "HudCloseCaption" element. The HUD element should look close to this:
+If your command menus use captions, then you may notice that the display is slow and not where you want it to be. This is likely the result of your HUD. To change it locate your HUD's "hudlayout.res" file and find the "HudCloseCaption" element. The HUD element should look close to this:
 
 	HudCloseCaption
 	{
@@ -58,4 +58,4 @@ If your voicemenu uses captions, then you may notice that the display is slow an
 
 Note that the actual HudCloseCaption you need to modify will vary based on the HUD itself. 
 
-Now set GrowTime, ItemHiddenTime, ItemFadeInTime, and ItemFadeOutTime to 0; those values delay the appearance and disappearance of captions, which is bad if your voicemenu(s) use(s) captions to display your binds. The other values are up to your choosing, as their optimal values are subjective.
+Now set GrowTime, ItemHiddenTime, ItemFadeInTime, and ItemFadeOutTime to 0; those values delay the appearance and disappearance of captions, which is bad if your command menu(s) use(s) captions to display your binds. The other values are up to your choosing, as their optimal values are subjective.

@@ -90,13 +90,14 @@ Result in-game:
 
 Syntax: `<title : string> { ... }`  
 
-A command menu is a collection of binds and toggle binds. You can insert command menu into parent command menus, or run `"exec $cmenu_<unformatted title>"`  
-NOTE: In the files, a command menu uses a unformatted title in which:  
+A command menu is a collection of binds and toggle binds. You can insert a command menu into parent command menus, or run `"exec $cmenu_<unformatted title>"`  
+NOTE: In the files, a command menu uses an unformatted title which:  
+
 * Has caption tags, punctuation, and non-ascii characters removed.  
 * Is all lower case.  
 * All spaces ( ) are replaced with underscores (_).  
 
-For instance, the command menu titled "Callouts" will use `"callouts"` internally in the command menu vpk. If you were to open this command menu, you'd need to call `exec $pageopen_callouts`.  
+For instance, the command menu titled "Callouts" will use `"callouts"` internally in the command menu vpk. If you were to open this command menu, you'd need to call `exec $cmenu_callouts`.  
 
 Example:  
 ```  
@@ -105,11 +106,11 @@ Example:
 	BIND "ENEMY SPY" "say_team *ENEMY SPY ROUND HERE*" |
 }
 ```  
-`*executes $pageopen_comp_callouts*`  
+`*executes $cmenu_comp_callouts*`  
 Result in game:  
 ![1. ENEMY PUSHING <newline>2. ENEMY SPY](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample2.png)
 
-To exit the menu, select an option, or run `cvm.exitmenu`.
+To exit the menu, select an option, or run `cmenu.exitmenu`.
 
 ### Key Value
 

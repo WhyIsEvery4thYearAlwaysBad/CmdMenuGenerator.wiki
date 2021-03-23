@@ -14,16 +14,16 @@ To actually *use* the command menu you want, you first need to peer into your co
 
 Code template if you want to open/close a command menu by holding/releasing a key:
 
-	alias +<name> "exec $pageopen_<unformatted command menu name>"
-	alias -<name> "cvm.exitmenu"
+	alias +<name> "exec $cmenu_<unformatted command menu name>"
+	alias -<name> "cmenu.exitmenu"
 	bind <KEY> +<name>
 
 Code template if you want to open/close a command menu by pressing a key once/twice: 
 
 	bind <KEY> +<name>
-	alias +<name 1> "exec $pageopen_<unformatted command menu name>"
+	alias +<name 1> "exec $cmenu_<unformatted command menu name>"
 	alias -<name 1> "alias -<name> -<name 2>; alias +<name>	+<name 2>"
-	alias +<name 2> "cvm.exitmenu"
+	alias +<name 2> "cmenu.exitmenu"
 	alias -<name 2> "alias -<name> -<name 1>; alias +<name> +<name 1>"
 	-<name 2>
 

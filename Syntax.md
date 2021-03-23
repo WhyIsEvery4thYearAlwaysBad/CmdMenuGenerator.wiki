@@ -1,6 +1,6 @@
-NOTE: 
-* Syntax can change at any time.  
-* How the captions display will vary based on your hud.  
+NOTE:
+* Syntax can change at any time since the standard syntax is still uncertain.  
+* How the captions display will vary based on your HUD display. 
 * Titles should be written as though you are writing captions.
   
 ### Comment

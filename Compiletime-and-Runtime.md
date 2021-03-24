@@ -1,10 +1,22 @@
 # Compiletime
 **Note: this program only generates the neccessary files needed for compilation. You will have to compile the captions and convert the main directory to a [VPK](https://developer.valvesoftware.com/wiki/VPK).**
 
-Command-Line syntax: `cvm_generate.exe <source file> [-o, --outputdir] [-h, --help]`
+Command-Line syntax: `<generator executable path> <source file> [-o, --outputdir] [-h, --help]`
+* `<generator executable path>` - File path to the generator.
 * `<source file>` - Path to file used for compilation. 
 * `-h`, `--help` - Displays the help menu.
 * `-o`, `--output-dir` - Output directory for configuration and caption files.
+
+
+## How do I use it?
+
+1. Download the generator.
+
+2. Create a file with the contents being your choice. You can use an example.
+
+3. Drag the file you created onto the generator.
+
+You can also just use the command line if you want more customization.
 
 # Runtime
 

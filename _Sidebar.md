@@ -1,5 +1,6 @@
 * [Home](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki)
 * [Introduction](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Introduction)
 * [Syntax](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax)
+* [Examples](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples)
 * [Compiletime and Runtime](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Compiletime-and-Runtime)
 * [Alias Reference](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Alias-Reference)

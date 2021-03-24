@@ -12,7 +12,7 @@ Command-Line syntax: `<generator executable path> <source file> [-o, --outputdir
 
 1. Download the generator.
 
-2. Create a file with the contents being your choice. You can use an example.
+2. Create a file with the contents being your choice. [You can use an example from this wiki.](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples)
 
 3. Drag the file you created onto the generator.
 

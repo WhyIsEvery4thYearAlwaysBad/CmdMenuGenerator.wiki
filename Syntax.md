@@ -2,7 +2,8 @@ NOTE:
 * Syntax can change at any time since the standard syntax is still uncertain.  
 * How the captions display will vary based on your HUD display. 
 * Titles should be written as though you are writing captions.
-  
+
+
 ### Comment
 
 `/* ... */` makes a block comment.
@@ -19,20 +20,20 @@ This command menu is unfinished. Don't compile yet.
 ### Bind
 
 A bind is a command or string of commands that executes when a key is pressed. ([More Info](https://wiki.teamfortress.com/wiki/Scripting#Bind))  
-In the VMG Language, a bind is a command string that is displayed as its title, and bound to a number key.
+In the CMG Language, a bind is a command string that is displayed as its title, and bound to a number key.
 
 Syntax: `BIND <title : string> <command string : string> |`  
 
 Example:
-`BIND "{Meme Bind}" "say Random Crits jokes are overrated." |`  
+`BIND "{Meme Bind}" "say Random Crit jokes are overrated." |`  
 
 Display in command menu:  
 
-!["1. {Meme Bind}" in source captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexample.png)  
+!["1. {Meme Bind}" in source captions.](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/blob/master/assets/example/bindexample.png)  
 `*1 key is pressed*`  
 Output:  
 
-!["Random Crits are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/bindexample_out.png)
+!["Random Crit jokes are overrated" in chat.](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/blob/master/assets/example/bindexample_out.png)
 
 The number key bound is determined by the bind's placement in a command menu.
 For example in the command menu:  
@@ -58,7 +59,7 @@ NOFORMAT "<I>Credits<I>" {
 }
 ```
 
-Result:
+Result in game:
 ```
 <—————————— Do you know the way to town sir?
 ——————————> Created By ME! <——————————
@@ -66,6 +67,7 @@ Result:
 ```
 
 #### Toggle Bind
+
 Syntax: `TOGGLE BIND <title : string> <command string : string> <title : string> <command string : string> ... |`
 
 A toggle bind is a bind with multiple states of command strings that are ran by activating the bind a certain amount of times. Each time a toggle bind is ran it changes its current command string to the next state until it modulates back to its first state. The first 2 strings are always the first state.

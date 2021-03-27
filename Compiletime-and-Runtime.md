@@ -43,7 +43,7 @@ To open the command menu you want simply look into the complied command menu fol
 
 (If you need to change the `cc_lang` cvar at any time, the caption language that this program uses is `commandmenu`)
 
-## The Displays
+## Caption Displays
 
 If your command menus use captions, then you may notice that the display is slow and not where you want it to be. This is likely the result of your HUD. To change it locate your HUD's "hudlayout.res" file and find the "HudCloseCaption" element. The HUD element should look close to this:
 

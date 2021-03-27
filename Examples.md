@@ -2,7 +2,7 @@
 
 These are for reference if you're having trouble understanding the generator.
 
-## Example 1
+## Spy Calls
 
 Generator code:
 
@@ -38,7 +38,7 @@ CFG script code:
 
 (Replace \<KEY\> with the key you want to use.)
 
-## Example 2
+## Meme binds
 
 Generator code:
 

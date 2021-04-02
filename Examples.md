@@ -1,10 +1,10 @@
 # Examples
 
-These are for reference if you're having trouble understanding the generator.
+Example CMenus that show the potential of this generator.
 
 ## Spy Calls
 
-Generator code:
+CMenu code:
 	
 	predisplay_time = "0"
 	linger_time = "0"
@@ -42,7 +42,7 @@ CFG script code:
 
 ## Meme binds
 
-Generator code:
+CMenu code:
 
 	"meme binds" {
 		BIND "Crit joke" "say Random crits are fair and balanced!" |
@@ -63,7 +63,7 @@ CFG script code:
 
 This is a CMenu meant to increase the convenience in making nav meshes, by allowing nav mesh creators to access common commands to one central place, so that they do not having to constantly rebind their keys.
 
-CMenu Code:
+CMenu code:
 
 	format = "<clr:234,209,174><B>$(nkey). $(str)<B> <cr>"
 	predisplay_time = "0"

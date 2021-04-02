@@ -1,3 +1,3 @@
-* `cmenu.exitmenu` - Exits a command menu if one has been activated.
-* `cmenu.on_exitmenu` - Executes after cmenu.exitmenu executes. 
-* `cmenu.on_page_exit` - Executes after selecting a bind (includes toggle binds).
+* `cmenu.exitmenu` - Exits a CMenu if any CMenus have been activated.
+* `cmenu.on_exitmenu` - Executes after the execution of cmenu.exitmenu.
+* `cmenu.on_cmenu_exit` - Executes after running a bind in CMenu.

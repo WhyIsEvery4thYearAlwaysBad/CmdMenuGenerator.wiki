@@ -10,6 +10,8 @@
 * [Examples](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples)
 	* [Spy Calls](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#spy-calls)
 	* [Meme Binds](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#meme-binds)
+	* [Nav Mesh Editor](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#nav-mesh-editor)
+	* [Amicdict's own CMenu](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#amicdict's-own-cmenu)
 * [Compiletime and Runtime](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Compiletime-and-Runtime)
 	* [Compiletime](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Compiletime-and-Runtime#compiletime)
 	* [Runtime](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Compiletime-and-Runtime#runtime)

@@ -7,17 +7,6 @@ Command-Line syntax: `<generator executable path> <source file> [-o, --outputdir
 * `-h`, `--help` - Displays the help menu.
 * `-o`, `--output-dir` - Output directory for configuration and caption files.
 
-
-## How do I use it?
-
-1. Download the generator.
-
-2. Create a file with the contents being your choice. [You can use an example from this wiki.](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples)
-
-3. Drag the file you created onto the generator.
-
-You can also just use the command line if you want more customization.
-
 # Runtime
 
 After compiling your command menus you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec cmenu_initialize" before using your command menus, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically.

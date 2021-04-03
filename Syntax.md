@@ -92,7 +92,7 @@ Result in-game:
 
 Syntax: `<title : string> { ... }`  
 
-A command menu is a collection of binds and toggle binds. You can insert a command menu into parent command menus, or run `"exec $cmenu_<unformatted title>"`  
+A command menu (or cmenu/CMenu for short) is a collection of binds and toggle binds. You can insert a command menu into parent command menus, or run `"exec $cmenu_<unformatted title>"`  
 NOTE: In the files, a command menu uses an unformatted title which:  
 
 * Has caption tags, punctuation, and non-ascii characters removed.  

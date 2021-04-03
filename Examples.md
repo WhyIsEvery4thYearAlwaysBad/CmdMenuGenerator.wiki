@@ -148,6 +148,7 @@ CMenu code:
 	
 CFG script code:
 
+	exec cmenu_initialize
 	bind v +open_navmenu
 	alias +open_navmenu0 "exec $cmenu_nav_mesh_editor"
 	alias -open_navmenu0 "alias -open_navmenu -open_navmenu1; alias +open_navmenu +open_navmenu1"
@@ -161,6 +162,7 @@ You can take a look at my own CMenu that I use in-game for inspiration.
 
 CFG script code:
 
+	exec cmenu_initialize
 	// For the main CMenu "root"
 	bind c +open_mmenu
 	alias +open_mmenu0 "exec $cmenu_root"

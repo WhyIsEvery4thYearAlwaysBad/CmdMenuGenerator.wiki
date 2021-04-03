@@ -20,7 +20,7 @@ You can also just use the command line if you want more customization.
 
 # Runtime
 
-After compiling your command menus you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec activate_cvm" before using your voicemenus' command menus, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically.
+After compiling your command menus you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec cmenu_initialize" before using your command menus, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically.
 
 To actually *use* the command menu you want, you first need to peer into your compiled command menu folder (and then the cfg folder), and then use the formatted and unformatted names of your command menus to figure the file of the wanted command menu. After that it's as simple just execing that command menu. Now the *method* used to run your command menus is based on preference, but I have templates of some methods below if you don't want to work out how to open them yourself.
 

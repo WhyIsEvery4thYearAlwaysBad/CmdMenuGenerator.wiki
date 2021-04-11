@@ -139,4 +139,4 @@ Legacy KVs:
 * `#cvm.boldbydefault` - If set to true, will bold all command menus with \<B\>. As a result, \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.italicizedbydefault` - If set to true, will italicize all entries with \<I\>. As a result, \<I\> in titles will unitalicize the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.defaultcolor` - Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any <clr> tags. Default value is "".
-`consolemode` - If set to true, then use the console to display binds instead of captions. Default value is "false".
+* <sup>(v0.2.5 - v0.3.1)</sup> `consolemode` - If set to true, then use the console to display binds instead of captions. Default value is "false".

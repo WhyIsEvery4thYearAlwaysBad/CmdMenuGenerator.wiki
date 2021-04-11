@@ -112,7 +112,7 @@ Example:
 Result in game:  
 ![1. ENEMY PUSHING <newline>2. ENEMY SPY](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample2.png)
 
-To exit the menu, select an option, or run `cmenu.exitmenu`.
+To exit a cmenu select a bind or run `cmenu.exitmenu`. The NOFORMAT modifier can be used with cmenus, but not the NOEXIT modifier since it's redundant.
 
 ### Key Value
 
@@ -127,7 +127,10 @@ Key Values used by the generator:
 * `linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
 * `format` - Sets formatting for titles of binds and command menus. Default value is "$(nkey). $(str)<cr>".
 All "$(nkey)" strings will be replaced with the bind/command menu's resulting number key, and all "$(str)" strings will be replaced with the bind/command menu's actual title. 
-* `consolemode` - If set to true, then use the console to display binds instead of captions. Default value is "false".
+* <sup>(v0.3.2+)</sup> `display` - Tells the subsqeuent cmenus what type of method to use to display binds.
+	* "caption" - Use close captioning to display binds.
+	* "console" - Use the `developer 1` console to display binds.
+	* "none" - No display method shall be used.
 
 **Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string for the \<cr\> tag to work.**
 
@@ -136,3 +139,4 @@ Legacy KVs:
 * `#cvm.boldbydefault` - If set to true, will bold all command menus with \<B\>. As a result, \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.italicizedbydefault` - If set to true, will italicize all entries with \<I\>. As a result, \<I\> in titles will unitalicize the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
 * `#cvm.defaultcolor` - Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any <clr> tags. Default value is "".
+`consolemode` - If set to true, then use the console to display binds instead of captions. Default value is "false".

@@ -149,7 +149,7 @@ Sets `cc_predisplay_time` to `predisplay_time` KV value after exiting a cmenu. T
 Sets `cc_linger_time` to `linger_time` KV value after exiting menu. This KV is primarily useful when dealing with other captions.
 
 ------
-### `format ( = "$(key). $(name)<cr>")`<sup>(v0.2.5+)</sup>
+### `format ( = "$(key). $(title)<cr>")`<sup>(v0.2.5+)</sup>
 
 Sets formatting for titles of binds and command menus. 
 
@@ -170,7 +170,7 @@ Three values are used:
 	* "none" - No display method shall be used.
 	
 ------
-### `KEY = ("")`<sup>(v0.3.3+)</sup>
+### `KEY ( = "")`<sup>(v0.3.3+)</sup>
 
 Forces the next bind/toggle bind/cmenu encountered to use the "KEY" KV value as the key to bind itself to, rather than using the number keys; the "KEY" KV is reset to "" afterwards. 
 

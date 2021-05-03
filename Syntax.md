@@ -190,6 +190,6 @@ Will italicize all entries with \<I\> if KV is set to "true". As a result \<I\> 
 Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any `<clr>` tags.
 
 ------
-### <sup>(v0.2.5 - v0.3.1)</sup> `consolemode ( = "false")` 
+### `consolemode ( = "false")`<sup>(v0.2.5 - v0.3.1)</sup>
 
 Uses the console to display binds instead of captions if KV is set to true.

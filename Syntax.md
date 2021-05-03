@@ -153,7 +153,7 @@ Sets `cc_linger_time` to `linger_time` KV value after exiting menu. This KV is p
 
 Sets formatting for titles of binds and command menus. 
 
-* All `$(nkey)`<sup>(v0.2.1 - v0.3.2)</sup> / "$(key)`<sup>(v0.3.3+)</sup> metastrings will be replaced with the bind/toggle bind/cmenus' keybind name.
+* All `$(nkey)`<sup>(v0.2.1 - v0.3.2)</sup> / `$(key)`<sup>(v0.3.3+)</sup> metastrings will be replaced with the bind/toggle bind/cmenus' keybind name.
 
 * All `$(str)`<sup>(v0.2.1 - v0.3.2)</sup> / `$(title)`<sup>(v0.3.3+)</sup> metastrings will be replaced with the bind/toggle bind/cmenus' actual title. 
 

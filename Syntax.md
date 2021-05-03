@@ -136,7 +136,7 @@ Example: `resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbui
 ------
 ### `resetkeys ( = "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10)"` 
 
-Command-String that runs after running a bind / toggle bind. 
+KV value is a command-string that runs whenever the `cmenu.exitmenu` alias is ran (typically when a bind / toggle bind is ran in a cmenu). 
 
 ------
 ### `predisplay_time ( = "0.25")` 

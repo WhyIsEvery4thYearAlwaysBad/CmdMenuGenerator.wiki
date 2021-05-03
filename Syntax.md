@@ -4,7 +4,7 @@ NOTE:
 * Titles should be written as though you are writing captions.
 
 
-### Comment
+## Comment
 
 `/* ... */` makes a block comment.
 `//` makes an inline comment.
@@ -17,7 +17,7 @@ This command menu is unfinished. Don't compile yet.
 // TODO: Remove unicode support.
 ```
 
-### Bind
+## Bind
 
 A bind is a command or string of commands that executes when a key is pressed. ([More Info](https://wiki.teamfortress.com/wiki/Scripting#Bind))  
 In the CMG Language, a bind is a command string that is displayed as its title, and bound to a number key.
@@ -48,7 +48,13 @@ The bind titled "Sniper!" will be bound to the 1 key, since it appears first.
 The bind titled "Sticky Trap!" will be bound to 2.  
 The bind titled "Flank!" will be bound to 3.  
 
-You can use prefix a bind, toggle bind, or command menu with `NOFORMAT` to display with only the bind title, instead of using the format KV. You can also use `NOEXIT` to prevent the bind from exiting, but it will not work on command menus because they do not exit menus by default. If a NOEXIT keyword was used on a command menu, the compiler will default to an error.   
+You can use modifiers with (or certain keywords prefixed to) a bind, toggle bind, or command menu to change their functionality.
+
+* `NOFORMAT` will display the title without using the format KV. 
+
+* `NOEXIT` will prevent binds/toggle binds/cmenus from exiting after being ran, but it will cause an error on command menus because they do not exit menus by default.
+
+* `KEY` KVs can be used to force binds to bind themselves to a specific key, rather than normally using the number keys. These binds will *not* move to the next number key to be used in a bind; instead the reserved number key will stay the same.
 
 e.g
 ```
@@ -56,6 +62,8 @@ NOFORMAT "<I>Credits<I>" {
         NOFORMAT TOGGLE BIND "<—————————— Do you know the way to town sir?<cr>" "" "Do you know the way to town sir? ——————————><cr>" "" |
         NOFORMAT NOEXIT BIND "——————————> Created By ME! <——————————<cr>" "" |
         NOFORMAT TOGGLE BIND "<—————————— Yeah it's back the way you came.<cr>" "" "Yeah it's back the way you came. ——————————><cr>" "" |
+		format = "Press '$(key)' $(str)"
+		KEY = "ENTER" BIND "to leave.<cr>" "" |
 }
 ```
 
@@ -64,9 +72,10 @@ Result in game:
 <—————————— Do you know the way to town sir?
 ——————————> Created By ME! <——————————
 <—————————— Yeah it's back the way you came.
+Press 'ENTER' to leave.
 ```
 
-#### Toggle Bind
+## Toggle Bind
 
 Syntax: `TOGGLE BIND <title : string> <command string : string> <title : string> <command string : string> ... |`
 
@@ -88,11 +97,12 @@ Result in-game:
 `*executes "debug=off"*`  
 `*cycles back to Debug Full*`  
 
-### Command Menu
+## Command Menu
 
 Syntax: `<title : string> { ... }`  
 
 A command menu (or cmenu/CMenu for short) is a collection of binds and toggle binds. You can insert a command menu into parent command menus, or run `"exec $cmenu_<unformatted title>"`  
+
 NOTE: In the files, a command menu uses an unformatted title which:  
 
 * Has caption tags, punctuation, and non-ascii characters removed.  
@@ -112,31 +122,74 @@ Example:
 Result in game:  
 ![1. ENEMY PUSHING <newline>2. ENEMY SPY](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample2.png)
 
-To exit a cmenu select a bind or run `cmenu.exitmenu`. The NOFORMAT modifier can be used with cmenus, but not the NOEXIT modifier since it's redundant.
+To exit a cmenu select a bind or run `cmenu.exitmenu`. The NOFORMAT modifier can be used with cmenus, but not the NOEXIT modifier since it is redundant and will cause a compiler error.
 
-### Key Value
+## Key Value
 
-Key-Values (KVs) are the program's main way of configuration. They can only be assigned.
+Key-Values (KVs) are the program's main way of configuration. KVs cannot have modifiers. They can be assigned values via the syntax below.
 
 Syntax: `<key : identifier> = <value : string>`
-Example: `resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"`
+Example: `resetkeys = "bind 1 quickbuild_1; bind 2 quickbuild_2; bind 3 quickbuild_3; bind 4 quickbuild_4"` This will set store the string after the = in `resetkeys`.
 
-Key Values used by the generator:
-* `resetkeys` - Command-String that runs after selecting a bind. Default value is "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10".
-* `predisplay_time` - cc_predisplay_time is set after exiting menu. Key Value determines the cvar value. Default value is "0.25".
-* `linger_time` - cc_linger_time is set after exiting menu. Key Value determines the cvar value. Default value is "0".
-* `format` - Sets formatting for titles of binds and command menus. Default value is "$(nkey). $(str)<cr>".
-All "$(nkey)" strings will be replaced with the bind/command menu's resulting number key, and all "$(str)" strings will be replaced with the bind/command menu's actual title. 
-* <sup>(v0.3.2+)</sup> `display` - Tells the subsqeuent cmenus what type of method to use to display binds.
-	* "caption" - Use close captioning to display binds.
-	* "console" - Use the `developer 1` console to display binds.
-	* "none" - No display method shall be used.
+(NOTE for below: Default values are in parenthesis.)
+
+------
+### `resetkeys ( = "bind 1 slot1; bind 2 slot2; bind 3 slot3; bind 4 slot4; bind 5 slot5; bind 6 slot6; bind 7 slot7; bind 8 slot8; bind 9 slot9; bind 0 slot10)"` 
+
+Command-String that runs after running a bind / toggle bind. 
+
+------
+### `predisplay_time ( = "0.25")` 
+
+Sets `cc_predisplay_time` to `predisplay_time` KV value after exiting a cmenu. This KV is primarily useful when dealing with other captions.
+
+------
+### `linger_time ( = "0")`
+
+Sets `cc_linger_time` to `linger_time` KV value after exiting menu. This KV is primarily useful when dealing with other captions.
+
+------
+### `format ( = "$(key). $(name)<cr>")`<sup>(v0.2.5+)</sup>
+
+Sets formatting for titles of binds and command menus. 
+
+* All `$(nkey)`<sup>(v0.2.1 - v0.3.2)</sup> / "$(key)`<sup>(v0.3.3+)</sup> metastrings will be replaced with the bind/toggle bind/cmenus' keybind name.
+
+* All `$(str)`<sup>(v0.2.1 - v0.3.2)</sup> / `$(title)`<sup>(v0.3.3+)</sup> metastrings will be replaced with the bind/toggle bind/cmenus' actual title. 
 
 **Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string for the \<cr\> tag to work.**
 
-Legacy KVs:
+------
+### `display ( = "captions")`<sup>(v0.3.2+)</sup>
 
-* `#cvm.boldbydefault` - If set to true, will bold all command menus with \<B\>. As a result, \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
-* `#cvm.italicizedbydefault` - If set to true, will italicize all entries with \<I\>. As a result, \<I\> in titles will unitalicize the selected characters. Note that the number key prepended will not be effected by this trick. Default value is "false".
-* `#cvm.defaultcolor` - Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any <clr> tags. Default value is "".
-* <sup>(v0.2.5 - v0.3.1)</sup> `consolemode` - If set to true, then use the console to display binds instead of captions. Default value is "false".
+Tells the subsqeuent cmenus what type of method to use to display binds. Can be changed at any time.
+Three values are used:
+
+	* "caption" - Use close captioning to display binds.
+	* "console" - Use the `developer 1` console to display binds.
+	* "none" - No display method shall be used.
+	
+------
+### `KEY = ("")`<sup>(v0.3.3+)</sup>
+
+Forces the next bind/toggle bind/cmenu encountered to use the "KEY" KV value as the key to bind itself to, rather than using the number keys; the "KEY" KV is reset to "" afterwards. 
+
+------
+### `#cvm.boldbydefault ( = "false")`<sup>(v0.0.1 - v0.2.0)</sup>
+
+Will bold all command menus with \<B\> if KV is set to "true". As a result \<B\> in titles will unbolden the selected characters. Note that the number key prepended will not be effected by this trick.
+
+------
+### `#cvm.italicizedbydefault ( = "false")`<sup>(v0.0.1 - v0.2.0)</sup>
+
+Will italicize all entries with \<I\> if KV is set to "true". As a result \<I\> in titles will unitalicize the selected characters. Note that the number key prepended will not be effected by this trick.
+
+------
+### `#cvm.defaultcolor ( = "")`<sup>(v0.0.1 - v0.2.0)</sup>
+
+Color tag that is inserted into every caption. Note that the number key prepended will not be effected by any `<clr>` tags.
+
+------
+### <sup>(v0.2.5 - v0.3.1)</sup> `consolemode ( = "false")` 
+
+Uses the console to display binds instead of captions if KV is set to true.

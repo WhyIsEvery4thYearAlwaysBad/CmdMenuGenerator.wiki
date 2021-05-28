@@ -28,7 +28,7 @@ Code template if you want to open/close a command menu by pressing a key once/tw
 	alias -<name 2> "alias -<name> -<name 1>; alias +<name> +<name 1>"
 	-<name 2>
 
-To open the command menu you want simply look into the complied command menu folder for the target command menu's unformatted name, which is prepended with "\$cmenuopen_". If your compiled command menu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) compiler that generally comes with your target Source game.
+To open the command menu you want simply look into the complied command menu folder for the target command menu's unformatted name, which is prepended with "\$cmenuopen_". If your compiled command menu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) generator that generally comes with your target Source game.
 
 (If you need to change the `cc_lang` cvar at any time, the caption language that this program uses is `commandmenu`)
 

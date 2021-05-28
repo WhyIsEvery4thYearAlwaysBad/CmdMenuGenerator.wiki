@@ -122,7 +122,7 @@ Example:
 Result in game:  
 ![1. ENEMY PUSHING <newline>2. ENEMY SPY](https://github.com/WhyIsEvery4thYearAlwaysBad/VoicemenuGenerator/blob/master/assets/example/pageexample2.png)
 
-To exit a cmenu select a bind or run `cmenu.exitmenu`. The NOFORMAT modifier can be used with cmenus, but not the NOEXIT modifier since it is redundant and will cause a compiler error.
+To exit a cmenu select a bind or run `cmenu.exitmenu`. The NOFORMAT modifier can be used with cmenus, but not the NOEXIT modifier since it is redundant and will cause a generator error.
 
 ## Key Value
 

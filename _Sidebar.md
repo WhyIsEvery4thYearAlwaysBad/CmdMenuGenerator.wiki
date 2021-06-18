@@ -4,7 +4,7 @@
 	* [Voice menu vs. Command menu](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Introduction#voice-menu-vs-command-menu)
 * [Syntax](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax)
 	* [Comments](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax#comments)
-	* [Raw String](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax#raw-string)
+	* [Raw String](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax#raw-stringv035)
 	* [Bind](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax#bind)
 	* [Command Menu](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax#command-menu)
 	* [Key Value](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Syntax#key-value)

@@ -16,7 +16,7 @@ This cmenu is unfinished. Don't compile yet.
 */
 // TODO: Remove unicode support.
 ```
-## Raw String<sup>(v0.3.6+)</sup>
+## Raw String<sup>(v0.3.5+)</sup>
 
 A raw string is a string that is directly inserted into the cmenu's cfg file. Backticks (`) can be escaped by prepending them with a backslash. 
 

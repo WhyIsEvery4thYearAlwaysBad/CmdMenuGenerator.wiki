@@ -1,21 +1,32 @@
-NOTE:
+NOTEs:
 * Syntax can change at any time since the standard syntax is still uncertain.  
 * How the captions display will vary based on your HUD display. 
-* Titles should be written as though you are writing captions.
+* TIP: Titles should be written as though you are writing captions.
 
 
-## Comment
+## Comments
 
 `/* ... */` makes a block comment.
 `//` makes an inline comment.
 
-Example:
+Examples:
 ```
 /*
-This command menu is unfinished. Don't compile yet.
+This cmenu is unfinished. Don't compile yet.
 */
 // TODO: Remove unicode support.
 ```
+## Raw String<sup>(v0.3.6+)</sup>
+
+A raw string is a string that is directly inserted into the cmenu's cfg file. Backticks (`) can be escaped by prepending them with a backslash. 
+
+Syntax: `` `<stuff>` ``
+
+Example: `` `alias "alter" "echo \\\\Test!//"`//<-------- The "\\\\" will convert to a "\\" in the cfg file.``
+
+In the CFG file: `alias "alter" "echo \\Test!//"`
+
+Double Quotes can also be escaped in regular strings.
 
 ## Bind
 

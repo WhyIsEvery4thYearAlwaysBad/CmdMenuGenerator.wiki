@@ -9,9 +9,11 @@ Command-Line syntax: `<generator executable path> <source file> [-o, --outputdir
 
 # Runtime
 
-After compiling your command menus you then drop the output folder into \<gamepath\>/custom or just \<gamepath\> if there is no custom folder (e.g tf/custom). Now you need to execute "exec cmenu_initialize" before using your command menus, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically. Should the installation process be properly followed, the message `echo [Command Menu Generator] Initialized command menus!` should appear in console, which signifies that your CMenus can be ran.
+After compiling your command menus you then drop the output folder into `\<gamepath\>/custom`, or just `\<gamepath\>` if there is no custom folder (e.g `tf/custom`). 
 
-To actually *use* the command menu you want, you first need to peer into your compiled command menu folder (and then the cfg folder), and then use the formatted and unformatted names of your command menus to figure the file of the wanted command menu. After that it's as simple just execing that command menu. Now the *method* used to run your command menus is based on preference, but I have templates of some methods below if you don't want to work out how to open them yourself.
+Now you need to run `exec cmenu_initialize` before using your command menus, otherwise they will not work; this can be done manually or by putting the aformentioned line into a CFG file executed automatically. Should the installation process be properly followed, the message `echo [Command Menu Generator] Initialized command menus!` should appear in console, which signifies that your CMenus can be ran.
+
+To actually *use* the cmenu you want, you first need to peer into your compiled cmenu folder (and then the cfg folder), and then use the formatted and unformatted names of your cmenus to figure the file of the wanted cmenu. After that it's as simple just execing that cmenu. Now the *method* used to run your cmenus is based on preference, but I have templates of some methods below if you don't want to work out how to open them yourself.
 
 Code template if you want to open/close a command menu by holding/releasing a key:
 
@@ -28,13 +30,13 @@ Code template if you want to open/close a command menu by pressing a key once/tw
 	alias -<name 2> "alias -<name> -<name 1>; alias +<name> +<name 1>"
 	-<name 2>
 
-To open the command menu you want simply look into the complied command menu folder for the target command menu's unformatted name, which is prepended with "\$cmenuopen_". If your compiled command menu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) generator that generally comes with your target Source game.
+To open the command menu you want simply look into the complied command menu folder for the target command menu's unformatted name, which is prepended with `$cmenuopen_`. If your compiled command menu is a [VPK](https://developer.valvesoftware.com/wiki/VPK), then open it with either [GCFScape](https://gamebanana.com/tools/26) or the [VPK](https://developer.valvesoftware.com/wiki/VPK) generator that generally comes with your target Source game.
 
 (If you need to change the `cc_lang` cvar at any time, the caption language that this program uses is `commandmenu`)
 
 ## Caption Displays
 
-If your command menus use captions, then you may notice that the display is slow and not where you want it to be. This is likely the result of your HUD. To change it locate your HUD's "hudlayout.res" file and find the "HudCloseCaption" element. The HUD element should look close to this:
+If your cmenus use captions, then you may notice that the display is slow and not where you want it to be. This is likely the result of your HUD. To change it locate your HUD's `hudlayout.res` file and find the `HudCloseCaption` element. The HUD element should look close to this:
 
 	HudCloseCaption
 	{
@@ -57,6 +59,6 @@ If your command menus use captions, then you may notice that the display is slow
 		"topoffset"		"0"
 	}
 
-Note that the actual HudCloseCaption you need to modify will vary based on the HUD itself. 
+Note that the actual `HudCloseCaption` you need to modify will vary based on the HUD itself. 
 
-Now set GrowTime, ItemHiddenTime, ItemFadeInTime, and ItemFadeOutTime to 0; those values delay the appearance and disappearance of captions, which is bad if your command menu(s) use(s) captions to display your binds. The other values are up to your choosing, as their optimal values are subjective.
+Now set `GrowTime`, `ItemHiddenTime`, `ItemFadeInTime`, and `ItemFadeOutTime` to 0 if you want to remove all delays; those values delay the appearance and disappearance of captions, which is bad if your cmenu(s) use(s) captions to display your binds. The other values are up to your choosing, as their optimal values are subjective.

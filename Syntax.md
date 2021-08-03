@@ -171,7 +171,7 @@ Sets formatting for titles of binds and command menus.
 **Sidenote: If the format KV is surrounded in \<B\> or \<I\> tags, you will have to append a space to the end of the string for the \<cr\> tag to work.**
 
 ------
-### `display ( = "captions")`<sup>(v0.3.2+)</sup>
+### `display ( = "caption")`<sup>(v0.3.2+)</sup>
 
 Tells the subsqeuent cmenus what type of method to use to display binds. Can be changed at any time.
 Three values are used:

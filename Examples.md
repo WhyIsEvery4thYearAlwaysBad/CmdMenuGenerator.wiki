@@ -162,16 +162,21 @@ You can take a look at my own CMenu that I use in-game for inspiration. However 
 
 CFG script code:
 
-	exec cmenu_initialize
-	// For the main CMenu "root"
-	bind c +open_mmenu
+	bind X +open_mmenu
 	alias +open_mmenu0 "exec $cmenu_root"
 	alias -open_mmenu0 "alias -open_mmenu -open_mmenu1; alias +open_mmenu +open_mmenu1"
 	alias +open_mmenu1 "cmenu.exitmenu"
 	alias -open_mmenu1 "alias -open_mmenu -open_mmenu0; alias +open_mmenu +open_mmenu0"
 	-open_mmenu1
-	// For my nav mesh editing CMenu
-	bind v +open_navmenu
+	// Calls
+	bind C +open_callmenu
+	alias +open_callmenu0 "exec $cmenu_calls"
+	alias -open_callmenu0 "alias -open_callmenu -open_callmenu1; alias +open_callmenu +open_callmenu1"
+	alias +open_callmenu1 "cmenu.exitmenu"
+	alias -open_callmenu1 "alias -open_callmenu -open_callmenu0; alias +open_callmenu +open_callmenu0"
+	-open_callmenu1
+	// Nav Mesh Editor
+	bind z +open_navmenu
 	alias +open_navmenu0 "exec $cmenu_nav_mesh_editor"
 	alias -open_navmenu0 "alias -open_navmenu -open_navmenu1; alias +open_navmenu +open_navmenu1"
 	alias +open_navmenu1 "cmenu.exitmenu"

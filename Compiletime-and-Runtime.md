@@ -1,5 +1,5 @@
 # Compiletime
-**Note: this program only generates the neccessary files needed for compilation. You will have to compile the captions and convert the main directory to a [VPK](https://developer.valvesoftware.com/wiki/VPK).**
+**Note: this program only generates the neccessary files needed for compilation. *You* will have to compile the captions and convert the main directory to a [VPK](https://developer.valvesoftware.com/wiki/VPK).**
 
 Command-Line syntax: `<generator executable path> <source file> [-o, --outputdir] [-h, --help]`
 * `<generator executable path>` - File path to the generator.

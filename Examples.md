@@ -156,9 +156,9 @@ CFG script code:
 	alias -open_navmenu1 "alias -open_navmenu -open_navmenu0; alias +open_navmenu +open_navmenu0"
 	-open_navmenu1
 	
-## [Amicdict's own CMenu](https://github.com/WhyIsEvery4thYearAlwaysBad/420weedsmoker69/blob/mastercoms/420cmdmenu.txt)
+## [Amicdict's own CMenu](https://github.com/WhyIsEvery4thYearAlwaysBad/420weedsmoker69/blob/mastercoms/420cmdmenu.cmenu)
 
-You can take a look at my own CMenu that I use in-game for inspiration.
+You can take a look at my own CMenu that I use in-game for inspiration. However it is quite large, because of the amount of binds I use for calls. If you don't need the call binds, then look into the cmenus directory in the `420weedsmoker69` repo.
 
 CFG script code:
 

@@ -16,5 +16,6 @@
 * [Examples](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples)
 	* [Spy Calls](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#spy-calls)
 	* [Meme Binds](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#meme-binds)
+	* [Trade Binds](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#trade-binds)
 	* [Nav Mesh Editor](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#nav-mesh-editor)
 	* [Amicdict's own CMenu](https://github.com/WhyIsEvery4thYearAlwaysBad/CmdMenuGenerator/wiki/Examples#amicdicts-own-cmenu)

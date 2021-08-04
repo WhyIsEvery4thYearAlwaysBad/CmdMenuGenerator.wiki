@@ -4,7 +4,7 @@ Example CMenus that show the potential of this generator.
 
 ## Spy Calls
 
-CMenu code:
+CMenu Generator code:
 	
 	predisplay_time = "0"
 	linger_time = "0"
@@ -38,11 +38,11 @@ CFG script code:
 	alias -menu2 "alias -menu -menu1; alias +menu +menu1"
 	-menu2
 
-(Replace \<KEY\> with the key you want to use.)
+(Replace `<KEY>` with the key you want to use.)
 
 ## Meme binds
 
-CMenu code:
+CMenu Generator code:
 
 	"meme binds" {
 		"[Crit jokes]" {
@@ -61,9 +61,10 @@ CFG script code:
 	alias +menu "exec $cmenu_meme_binds"
 	alias -menu "cmenu.exitmenu"
 
-(Replace \<KEY\> with the key you want to use.)
+(Replace `<KEY>` with the key you want to use.)
 
 ## Trade Binds
+
 Note: The prices listed in the binds are not meant to reflect current prices of items, I don't actually sell any of these items, and the comments do not neccesarily reflect my actual opinions.
 
 CMenu Generator code:
@@ -109,7 +110,7 @@ CMenu Generator code:
 				BIND "(B) Killstreak Ubersaw Kit" "say Buying Ubersaw KS Kit for 40 ref on backpack.tf!" |
 			}
 			"[Stranges]" {
-				// Why are Strange Kritzkrieg THAT expensive?
+				// Why are Strange Kritzkriegs THAT expensive?
 				BIND "(B) Strange Kritzkreig" "say Buying Strange Kritzkrieg for 43 keys on backpack.tf!" |
 				"[Parts]" {
 					// For my new crusader's crossbow skin.
@@ -132,11 +133,13 @@ CFG Code:
 	alias -trade_menu2 "alias -trade_menu -trade_menu1; alias +trade_menu +trade_menu1"
 	-trade_menu2
 
+(Replace `<KEY>` with the key you want to use.)
+
 ## Nav Mesh Editor
 
 This is a CMenu meant to increase the convenience in making [nav meshes](https://developer.valvesoftware.com/wiki/Navigation_Meshes), by allowing nav mesh creators to access common commands to one central place, so that they do not having to constantly rebind their keys.
 
-CMenu code:
+CMenu Generator code:
 
 	format = "<clr:234,209,174><B>$(nkey). $(str)<B> <cr>"
 	predisplay_time = "0"
